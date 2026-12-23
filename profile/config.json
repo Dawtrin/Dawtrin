@@ -1,0 +1,125 @@
+{
+  "username": "Dawtrin",
+  "name": "RinnSan",
+  "role": "if u know u know",
+  "location": "Da Nang, VietNam",
+  "about": [
+    {
+      "date": "2026-12",
+      "message": "searching for that one glitch in the matrix — main character arc"
+    },
+    {
+      "date": "2026-09",
+      "message": "uni mode ON // late-night commits, iced coffee, zero sleep"
+    },
+    {
+      "date": "2025-10",
+      "message": "shipping chaotic side quests & leveling up the stack"
+    },
+    {
+      "date": "2024-10",
+      "message": "git init dawtrin — spawn point unlocked"
+    }
+  ],
+  "stack": [
+    { "name": "Antigravity", "icon": "custom:antigravity" },
+    { "name": "Codex", "icon": "openai" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "React", "icon": "react" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "C", "icon": "c" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Android", "icon": "android" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "VS Code", "icon": "custom:vscode" }
+  ],
+  "projects": [
+    {
+      "name": "SyncGate",
+      "url": "https://github.com/Dawtrin/SyncGate",
+      "description": "POSIX IPC concurrent ticket booking system built for real-time process sync.",
+      "language": "C",
+      "languageColor": "#4F8EF7",
+      "tags": ["POSIX", "IPC", "Concurrency"]
+    },
+    {
+      "name": "nexus_banking-RMI",
+      "url": "https://github.com/Dawtrin/nexus_banking-RMI",
+      "description": "Distributed banking system powered by Java RMI and client-server architecture.",
+      "language": "Java",
+      "languageColor": "#E84A5F",
+      "tags": ["Java", "RMI", "Distributed"]
+    },
+    {
+      "name": "Rinn_UniOps",
+      "url": "https://github.com/Dawtrin/Rinn_UniOps",
+      "description": "University operations web app streamlining campus workflows and tasks.",
+      "language": "JavaScript",
+      "languageColor": "#A855F7",
+      "tags": ["JS", "Web", "UniOps"]
+    },
+    {
+      "name": "Lap-Trinh-Di-Dong-RinnSan",
+      "url": "https://github.com/Dawtrin/Lap-Trinh-Di-Dong-RinnSan",
+      "description": "Mobile app development labs and projects engineered with Kotlin on Android.",
+      "language": "Kotlin",
+      "languageColor": "#7F52FF",
+      "tags": ["Kotlin", "Android", "Mobile"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@dawnt_r25_",
+      "url": "https://www.instagram.com/dawnt_r25_/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@Dawtrin",
+      "url": "https://github.com/Dawtrin",
+      "icon": "github"
+    },
+    {
+      "label": "Email",
+      "handle": "dattrandn@gmail.com",
+      "url": "mailto:dattrandn@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "avatar": {
+    "file": "profile/avatar.jpg",
+    "gridSize": 40,
+    "crop": { "left": 240, "top": 40, "width": 200, "height": 200 }
+  },
+  "palette": {
+    "light": {
+      "card": "#F5F3FC",
+      "border": "#D6CEF0",
+      "text": "#121226",
+      "muted": "#59557A",
+      "accent": "#6A2FB5",
+      "accentBlue": "#1E3A8A",
+      "accentRed": "#C9184A",
+      "squares": ["#E8E3F6", "#7F98E8", "#7C4DDA", "#C9184A", "#7A0923"],
+      "avatarShades": ["#24143D", "#3B2870", "#5C3FA6", "#8B42D1", "#C4337A", "#EC5870", "#FFE3EC"]
+    },
+    "dark": {
+      "card": "#0C0E18",
+      "border": "#262344",
+      "text": "#F4F1FF",
+      "muted": "#9B96C2",
+      "accent": "#8B5CF6",
+      "accentBlue": "#2E4BC6",
+      "accentRed": "#FF3B5C",
+      "squares": ["#17192B", "#24347A", "#6A2FB5", "#D11D4E", "#FF3B5C"],
+      "avatarShades": ["#121530", "#1E2B6E", "#4A2791", "#7C3AED", "#C92A6B", "#F25C78", "#FFE6EE"]
+    }
+  }
+}

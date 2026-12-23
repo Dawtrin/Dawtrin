@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RinnSan — Profile README Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      transition: background .25s ease, color .25s ease;
+    }
+    body.dark { background: #0d1117; color: #e6edf3; }
+    body.light { background: #ffffff; color: #1f2328; }
+    .toolbar {
+      max-width: 896px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(139,92,246,.35);
+      background: rgba(139,92,246,.08);
+    }
+    .toolbar button {
+      cursor: pointer;
+      border: 1px solid rgba(139,92,246,.5);
+      background: #6A2FB5;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-family: inherit;
+    }
+    .readme {
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    body.dark .readme { border-color: #30363d; background: #0d1117; }
+    body.light .readme { border-color: #d0d7de; background: #ffffff; }
+    .row { display: flex; gap: 12px; justify-content: center; flex-wrap: nowrap; }
+    .row img { display: block; height: auto; }
+    .full { width: 100%; }
+    .half { width: 49%; }
+    .third { width: 32%; }
+    a.card-link { display: contents; }
+  </style>
+</head>
+<body class="dark">
+  <div class="toolbar">
+    <div><strong>@Dawtrin</strong> · GitHub README Preview (896px width)</div>
+    <button id="toggle">Switch to Light Mode</button>
+  </div>
+  <div class="readme" id="readme"></div>
+  <script>
+    const projects = [{"name":"SyncGate","url":"https://github.com/Dawtrin/SyncGate","description":"POSIX IPC concurrent ticket booking system built for real-time process sync.","language":"C","languageColor":"#4F8EF7","tags":["POSIX","IPC","Concurrency"]},{"name":"nexus_banking-RMI","url":"https://github.com/Dawtrin/nexus_banking-RMI","description":"Distributed banking system powered by Java RMI and client-server architecture.","language":"Java","languageColor":"#E84A5F","tags":["Java","RMI","Distributed"]},{"name":"Rinn_UniOps","url":"https://github.com/Dawtrin/Rinn_UniOps","description":"University operations web app streamlining campus workflows and tasks.","language":"JavaScript","languageColor":"#A855F7","tags":["JS","Web","UniOps"]},{"name":"Lap-Trinh-Di-Dong-RinnSan","url":"https://github.com/Dawtrin/Lap-Trinh-Di-Dong-RinnSan","description":"Mobile app development labs and projects engineered with Kotlin on Android.","language":"Kotlin","languageColor":"#7F52FF","tags":["Kotlin","Android","Mobile"]}];
+    const links = [{"label":"Instagram","handle":"@dawnt_r25_","url":"https://www.instagram.com/dawnt_r25_/","icon":"instagram"},{"label":"GitHub","handle":"@Dawtrin","url":"https://github.com/Dawtrin","icon":"github"},{"label":"Email","handle":"dattrandn@gmail.com","url":"mailto:dattrandn@gmail.com","icon":"gmail"}];
+    let mode = 'dark';
+    function render() {
+      document.body.className = mode;
+      document.getElementById('toggle').textContent = mode === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode';
+      const el = document.getElementById('readme');
+      el.innerHTML = `
+        <div class="row"><img class="full" src="./profile/cards/header-${mode}.svg" /></div>
+        <div class="row"><img class="full" src="./profile/cards/about-${mode}.svg" /></div>
+        <div class="row"><img class="full" src="./profile/cards/stack-${mode}.svg" /></div>
+        <div class="row">
+          <img class="half" src="./profile/cards/stats-${mode}.svg" />
+          <img class="half" src="./profile/cards/languages-${mode}.svg" />
+        </div>
+        <div class="row"><img class="full" src="./profile/cards/streak-${mode}.svg" /></div>
+        <div class="row"><img class="full" src="./profile/cards/projects-heading-${mode}.svg" /></div>
+        <div class="row">
+          <a class="card-link" href="${projects[0].url}" target="_blank"><img class="half" src="./profile/cards/project-0-${mode}.svg" /></a>
+          <a class="card-link" href="${projects[1].url}" target="_blank"><img class="half" src="./profile/cards/project-1-${mode}.svg" /></a>
+        </div>
+        <div class="row">
+          <a class="card-link" href="${projects[2].url}" target="_blank"><img class="half" src="./profile/cards/project-2-${mode}.svg" /></a>
+          <a class="card-link" href="${projects[3].url}" target="_blank"><img class="half" src="./profile/cards/project-3-${mode}.svg" /></a>
+        </div>
+        <div class="row">
+          ${links.map((l, i) => `<a class="card-link" href="${l.url}" target="_blank"><img class="third" src="./profile/cards/link-${i}-${mode}.svg" /></a>`).join('')}
+        </div>
+        <div class="row"><img class="full" src="./profile/cards/footer-${mode}.svg" /></div>
+      `;
+    }
+    document.getElementById('toggle').addEventListener('click', () => {
+      mode = mode === 'dark' ? 'light' : 'dark';
+      render();
+    });
+    render();
+  </script>
+</body>
+</html>
