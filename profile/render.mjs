@@ -505,7 +505,9 @@ async function renderHeader(theme) {
     <!-- Pixel Name -->
     <g clip-path="url(#nameClip-${theme})">
       ${nameRects.join('')}
-      <rect class="sweep" x="430" y="96" width="120" height="170" fill="url(#sweep-${theme})" transform="skewX(-18)"/>
+      <g transform="skewX(-18)">
+        <rect class="sweep" x="430" y="96" width="120" height="170" fill="url(#sweep-${theme})"/>
+      </g>
     </g>
     <!-- Divider -->
     <line x1="448" y1="286" x2="1220" y2="286" stroke="${p.border}" stroke-width="1.2"/>
@@ -606,13 +608,15 @@ async function renderStack(theme) {
     const delay = 0.08 * i;
     const accent = tileAccents[(col + row) % tileAccents.length];
     const iconPath = getIconSvgPath(t.icon);
-    return `<g class="tile" style="animation-delay:${delay.toFixed(2)}s" transform="translate(${x},${y})">
-      <rect x="0" y="0" width="${tileW}" height="${tileH}" rx="12" fill="${p.squares[0]}" stroke="${p.border}" stroke-width="1.2"/>
-      <rect x="0" y="0" width="${tileW}" height="4" rx="2" fill="${accent}" opacity="0.9"/>
-      <g transform="translate(${(tileW - 34) / 2}, 22) scale(${34 / 24})">
-        <path d="${iconPath}" fill="${p.text}"/>
+    return `<g transform="translate(${x},${y})">
+      <g class="tile" style="animation-delay:${delay.toFixed(2)}s">
+        <rect x="0" y="0" width="${tileW}" height="${tileH}" rx="12" fill="${p.squares[0]}" stroke="${p.border}" stroke-width="1.2"/>
+        <rect x="0" y="0" width="${tileW}" height="4" rx="2" fill="${accent}" opacity="0.9"/>
+        <g transform="translate(${(tileW - 34) / 2}, 22) scale(${34 / 24})">
+          <path d="${iconPath}" fill="${p.text}"/>
+        </g>
+        <text class="txt" x="${tileW / 2}" y="86" text-anchor="middle" font-size="12.5" font-weight="700">${esc(t.name)}</text>
       </g>
-      <text class="txt" x="${tileW / 2}" y="86" text-anchor="middle" font-size="12.5" font-weight="700">${esc(t.name)}</text>
     </g>`;
   }).join('');
 
